@@ -3,8 +3,9 @@ Take on the role of a small fairy exiled from the fairy world trying to bring an
 
 # What can I do in Fairy Game?
 ## Explore
-The garden is divided up into //different areas//, each of which is home to its own unique plants, creatures, and adventures. When you first start the game, your range is limited to the home base and the //first area//. As you explore, you'll come across fairy shrines, each of which is marked with an item needed to activate the shrine. Often, this item is a plant that you have to grow, harvest and then present to the shrine to grant access to the shrine's associated area. The other way to gain access to new areas is by progressing through the main story quests of the game. Upon "clearing" one area's main story quests, the next area and its quests will become available to the player.
+The garden is divided up into //different areas//, each of which is home to its own unique plants, creatures, and adventures. When you first start the game, your range is limited to the home tree and the //first area//. As you explore, you'll come across //fairy shrines//, each of which is marked with an item needed to activate the shrine. Often, this item is a plant that you have to grow, harvest and then present to the shrine to grant access to the shrine's associated area. The other way to gain access to new areas is by progressing through the main story quests of the game. Upon "clearing" one area's main story quests, the next area and its quests will become available to the player.
 ### The Home Tree
+The home tree is the player's house, but most importantly, it's also their home. The home tree is a customizable space consisting of the //Jar Bar//, the //Merchant's Square//, and the //Willow Apartments//. ___There was supposed to be something located behind the tree but I don't remember it___
 ### Garden Areas
 ### Dungeons
 ## Create
