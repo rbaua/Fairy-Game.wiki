@@ -1,8 +1,9 @@
 # What Is Fairy Game?
-Take on the role of a small fairy exiled from the fairy world trying to bring an abandoned garden to its former glory. After being exiled from the fairy world, you blah blah blah blah blah blah I'm going to let Rachel type the rest of the synopsis. For now I'm just writing a big blurb so that it looks like there's substance here when there really isn't. Maybe later we will also have an official blurb that we put on promotional material!
+Take on the role of a small fairy exiled from the fairy world trying to bring an abandoned garden to its former glory. After being exiled from the fairy world and ostracized from the only community that you've ever known, you're on a quest to regain your magic abilities and help restore the garden that you find yourself in to its former glory. Battle your way through dungeons, craft unique items from the plants and resources that you've harvested, and create your own community out of all of the creatures you help along the way.
 
 # What can I do in Fairy Game?
 ## Explore
+The garden is divided up into //different areas//, each of which is home to its own unique plants, creatures, and adventures. When you first start the game, your range is limited to the home base and the //first area//. As you explore, you'll come across fairy shrines, each of which is marked with an item needed to activate the shrine. Often, this item is a plant that you have to grow, harvest and then present to the shrine to grant access to the shrine's associated area. The other way to gain access to new areas is by progressing through the main story quests of the game. Upon "clearing" one area's main story quests, the next area and its quests will become available to the player.
 ### The Home Tree
 ### Garden Areas
 ### Dungeons
