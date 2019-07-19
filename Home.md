@@ -1,5 +1,5 @@
 # What Is Fairy Game?
-Take on the role of a small fairy exiled from the fairy world trying to bring an abandoned garden to its former glory. After being exiled from the fairy world and ostracized from the only community that you've ever known, you're on a quest to regain your magic abilities and help restore the garden that you find yourself in to its former glory. Battle your way through dungeons, craft unique items from the plants and resources that you've harvested, and create your own community out of all of the creatures you help along the way.
+Take on the role of a small fairy exiled from the fairy world who finds themself in an abandoned and overgrown garden. After being exiled from the fairy world and ostracized from the only community that you've ever known, you're on a quest to regain your magic abilities and help restore the garden that you find yourself in to its former glory. Battle your way through dungeons, craft unique items from the plants and resources that you've harvested, and create your own community out of all of the creatures you help along the way.
 
 # What can I do in Fairy Game?
 
