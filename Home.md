@@ -29,11 +29,11 @@ There are regular items (daffodils, ash wood, dewdrops) as well as fantasy items
 * Abilities that as you progress through the game, you unlock
 * Nature’s Essence
    * Gain the ability to talk to the spirit of a plant and harvest without removing the plant
-   *Gain less than you would initially, but will also gain resources over time
+   * Gain less than you would initially, but will also gain resources over time
 * Fae Recycling
-   *Harvest a small portion of plant, doesn’t kill it, allows you to continue to harvest without replanting (using seeds)
+   * Harvest a small portion of plant, doesn’t kill it, allows you to continue to harvest without replanting (using seeds)
 * Combat abilities
-   *AOE, single bolt attacks, ranged AOE, healing
+   * AOE, single bolt attacks, ranged AOE, healing
 * Flying
 * Double Jump
 * Lucky Farming (Green Thumb)
