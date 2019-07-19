@@ -1,1 +1,1 @@
-ohhhhhhh
+In your exploration of the garden, you'll come across fairy shrines, each of which is marked with an item needed to activate the shrine. Often, this item is a plant that you have to grow, harvest and then present to the shrine to grant access to the shrine's associated area. 
