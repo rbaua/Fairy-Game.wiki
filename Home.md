@@ -16,8 +16,25 @@ Upon unlocking each new area, you're faced with wild overgrowth, thorny bushes a
 The entrances to dungeons are found scattered throughout the over-world, and the player must explore to find all of them. Dungeons are easier to defeat during the day, but offer rarer and more abundant rewards when defeated at night. Each area of the garden has a predetermined amount of dungeons that are a part of the main story, and are pre-designed as opposed to procedurally generated. Dungeons will, on occasion, have areas that are blocked off or inaccessible to the player until they have met a certain requirement or acquired a specific fairy ability. These areas may contain rare items, or fairies that are trapped in crystals that improve your reputation with the fairy community when freed. These items and fairies can only be found once, and will not respawn. To progress to the next area of the garden, every dungeon in the previous area must be defeated. Once the area has been fully completed, //NPC// will appear, allowing you to defeat an infinite number of procedurally generated dungeons. These dungeons are challenging, but offer great rewards.
 
 ## Create
+
 ###Gardening
+There are two different ways to plant seeds: single-seed planting, where you place one seed at a time, and multi-seed planting, where you plot out an area and it automatically fills with your selected plant type. Each type of plant takes up a pre-set amount of space in both modes, so usage is up to the player's personal preference. Smaller crops, like flowers, mushrooms, and //non flower small plants// grow fairly quickly and are destroyed upon harvesting. Larger plants, like melons, pumpkins, and gourds, take a long time to grow and can either be harvested, destroying the plant, or hollowed out, leaving a space for an NPC to come along and make into a home. ___ More info on Pumpkins and Their Usage___. You can garden in pre-determined areas in both the home base and all of the other garden areas. Gardening in a corrupted area will help restore it. 
+
 ###Crafting
+Wands, armor, staves, furniture, and cosmetic items can all be crafted using resources grown and gathered in the gardens. 
+There are regular items (daffodils, ash wood, dewdrops) as well as fantasy items (elder lily, water energy, birdsong) that grant special additions to items when used in crafting. ___Still being flushed out___
+
 ## Progress
 ###Fairy Abilities
-###
+* Abilities that as you progress through the game, you unlock
+* Nature’s Essence
+* *Gain the ability to talk to the spirit of a plant and harvest without removing the plant
+* *Gain less than you would initially, but will also gain resources over time
+* Fae Recycling
+* *Harvest a small portion of plant, doesn’t kill it, allows you to continue to harvest without replanting (using seeds)
+* Combat abilities
+* *AOE, single bolt attacks, ranged AOE, healing
+* Flying
+* Double Jump
+* Lucky Farming (Green Thumb)
+
