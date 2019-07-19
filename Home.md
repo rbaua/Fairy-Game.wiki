@@ -17,15 +17,15 @@ The entrances to dungeons are found scattered throughout the over-world, and the
 
 ## Create
 
-###Gardening
+### Gardening
 There are two different ways to plant seeds: single-seed planting, where you place one seed at a time, and multi-seed planting, where you plot out an area and it automatically fills with your selected plant type. Each type of plant takes up a pre-set amount of space in both modes, so usage is up to the player's personal preference. Smaller crops, like flowers, mushrooms, and //non flower small plants// grow fairly quickly and are destroyed upon harvesting. Larger plants, like melons, pumpkins, and gourds, take a long time to grow and can either be harvested, destroying the plant, or hollowed out, leaving a space for an NPC to come along and make into a home. ___ More info on Pumpkins and Their Usage___. You can garden in pre-determined areas in both the home base and all of the other garden areas. Gardening in a corrupted area will help restore it. 
 
-###Crafting
+### Crafting
 Wands, armor, staves, furniture, and cosmetic items can all be crafted using resources grown and gathered in the gardens. 
 There are regular items (daffodils, ash wood, dewdrops) as well as fantasy items (elder lily, water energy, birdsong) that grant special additions to items when used in crafting. ___Still being flushed out___
 
 ## Progress
-###Fairy Abilities
+### Fairy Abilities
 * Abilities that as you progress through the game, you unlock
 * Nature’s Essence
    * Gain the ability to talk to the spirit of a plant and harvest without removing the plant
