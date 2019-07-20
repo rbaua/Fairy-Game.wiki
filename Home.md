@@ -26,7 +26,7 @@ There are regular items (daffodils, ash wood, dewdrops) as well as fantasy items
 
 ## Progress
 ### Fairy Abilities
-* Abilities that as you progress through the game, you unlock
+Abilities that are unlocked at the //fairy shrine// as you progress through the game.
 * Nature’s Essence
    * Gain the ability to talk to the spirit of a plant and harvest without removing the plant
    * Gain less than you would initially, but will also gain resources over time
